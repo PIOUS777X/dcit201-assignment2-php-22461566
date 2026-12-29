@@ -17,7 +17,22 @@ php index.php
 Output:
 
 ```
-PASTE OUTPUT HERE
+DCIT 201, 85: added
+DCIT 203, 72.5: added
+MATH 223, 64: added
+STAT 221, 105: rejected
+DCIT 201 again: rejected
+dcit201, 50: rejected
+Courses: 3
+Average: 73.83
+DCIT 201 grade: A
+DCIT 203 grade: B
+MATH 223 grade: C
+UGRC 110 grade: N/A
+Caught: Name cannot be empty
+Caught: Cannot access private property StudentRecord::$scores
+Caught: Cannot modify readonly property StudentRecord::$studentId
+
 ```
 
 ### Explanation
@@ -36,7 +51,16 @@ php index.php
 Output:
 
 ```
-PASTE OUTPUT HERE
+Jasmine Rice 5kg (FD-001) - GHS 120.00, expires 2027-06-30
+Fresh Milk 1L (FD-002) - GHS 25.00, expires 2026-11-15
+Electric Kettle (EL-001) - GHS 180.00, warranty 12 months
+Tecno Spark (PH-001) - GHS 1500.00, warranty 12 months, 128GB storage
+FD-001 expired: no
+FD-002 expired: yes
+After 10% discount: Tecno Spark (PH-001) - GHS 1350.00, warranty 12 months, 128GB storage
+Phone is a Product: yes
+Parent of SmartPhone: ElectronicItem
+Parent of ElectronicItem: Product
 ```
 
 ### Explanation
@@ -46,7 +70,9 @@ PASTE OUTPUT HERE
 Error from overriding `getSku()` in `FoodItem`:
 
 ```
-PASTE ERROR HERE
+Fatal error: Uncaught ArgumentCountError:
+Too many arguments to function Product::getSku(),
+1 passed and exactly 0 expected
 ```
 
 `getSku()` is declared `final`, so PHP does not allow a subclass to override it.
@@ -63,7 +89,13 @@ php index.php
 Output:
 
 ```
-PASTE OUTPUT HERE
+Amount: GHS 200.00 | Method: MTN Mobile Money | Fee: GHS 2.00 | Total: GHS 202.00
+Amount: GHS 200.00 | Method: Card ending 1234 | Fee: GHS 5.00 | Total: GHS 205.00
+Amount: GHS 200.00 | Method: Cash | Fee: GHS 0.00 | Total: GHS 200.00
+Amount: GHS 200.00 | Method: GCB Bank Transfer | Fee: GHS 3.50 | Total: GHS 203.50
+Total fees: GHS 10.50
+Caught: Phone number must be 10 digits starting with 0
+
 ```
 
 ### Explanation
@@ -82,7 +114,29 @@ php index.php
 Output:
 
 ```
-PASTE OUTPUT HERE
+Name,ID,Score
+Ama Mensah,11000001,85
+Kofi Boateng,11000002,72
+Efua Asante,11000003,64
+3 records. Generated on 2026-12-29
+
+Saved to output/scores.csv
+
+
+# Lab Scores
+
+| Name | ID | Score |
+| --- | --- | --- |
+| Ama Mensah | 11000001 | 85 |
+| Kofi Boateng | 11000002 | 72 |
+| Efua Asante | 11000003 | 64 |
+
+3 records. Generated on 2026-12-29
+
+Saved to output/scores.md
+
+
+Caught: Cannot instantiate abstract class ReportExporter
 ```
 
 ### Explanation
