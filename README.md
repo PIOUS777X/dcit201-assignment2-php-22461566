@@ -4,8 +4,6 @@
 - **Student ID:** 22461566
 - **Repository:** https://github.com/PIOUS777X/dcit201-assignment2-php-22461566
 
-## AI use
-I used Claude (an AI tool) to write the code and draft this README. My lecturer permitted AI use because the deadline was near.
 
 ## Question 1
 
